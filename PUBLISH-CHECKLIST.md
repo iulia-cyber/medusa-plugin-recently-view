@@ -7,7 +7,7 @@
    git init
    git add .
    git commit -m "Initial release"
-   git remote add origin https://github.com/iulia_cyber/medusa-plugin-recently-view.git
+   git remote add origin https://github.com/iulia-cyber/medusa-plugin-recently-view.git
    git push -u origin main
    ```
 
@@ -23,7 +23,7 @@ npm login
 npm publish
 ```
 
-For scoped package (`@iulia_cyber/medusa-plugin-recently-view`):
+For scoped package (`@iulia-cyber/medusa-plugin-recently-view`):
 ```bash
 npm publish --access public
 ```

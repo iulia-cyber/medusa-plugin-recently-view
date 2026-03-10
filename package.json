@@ -5,11 +5,11 @@
   "author": "Maria Iuliana Sima <simamariaiuliana@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "https://github.com/iulia_cyber/medusa-plugin-recently-view"
+    "url": "https://github.com/iulia-cyber/medusa-plugin-recently-view"
   },
-  "homepage": "https://github.com/iulia_cyber/medusa-plugin-recently-view#readme",
+  "homepage": "https://github.com/iulia-cyber/medusa-plugin-recently-view#readme",
   "bugs": {
-    "url": "https://github.com/iulia_cyber/medusa-plugin-recently-view/issues"
+    "url": "https://github.com/iulia-cyber/medusa-plugin-recently-view/issues"
   },
   "license": "MIT",
   "files": [

@@ -126,7 +126,7 @@ const { product_ids } = await res.json()
    npm publish
    ```
 
-   For a **scoped package** (e.g. `@iulia_cyber/medusa-plugin-recently-view`):
+   For a **scoped package** (e.g. `@iulia-cyber/medusa-plugin-recently-view`):
    ```bash
    npm publish --access public
    ```
